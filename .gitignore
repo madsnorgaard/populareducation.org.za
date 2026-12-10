@@ -47,3 +47,6 @@ web/sites/default/default.services.yml
 
 .jumbo/
 .jumbo/jumbo.db
+
+# Theme build dependencies (dist/ is committed, node_modules is not)
+web/themes/custom/*/node_modules/
