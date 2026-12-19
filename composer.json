@@ -15,7 +15,7 @@
         "drupal/admin_toolbar": "^3.5",
         "drupal/config_split": "^2.0",
         "drupal/core-composer-scaffold": "^11",
-        "drupal/core-project-message": "^12",
+        "drupal/core-project-message": "^11",
         "drupal/core-recommended": "^11",
         "drupal/gin": "^5.0",
         "drupal/gin_toolbar": "^3.0",
