@@ -13,7 +13,7 @@ dependencies:
   module:
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.audio_item.default
 targetEntityType: node
 bundle: audio_item

@@ -17,7 +17,7 @@ dependencies:
     - link
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.tool.default
 targetEntityType: node
 bundle: tool

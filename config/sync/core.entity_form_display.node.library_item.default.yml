@@ -16,7 +16,7 @@ dependencies:
     - link
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.library_item.default
 targetEntityType: node
 bundle: library_item

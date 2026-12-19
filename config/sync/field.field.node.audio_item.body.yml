@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.audio_item
   module:
-    - text
+    - text_with_summary
 id: node.audio_item.body
 field_name: body
 entity_type: node
