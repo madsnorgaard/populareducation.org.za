@@ -6,6 +6,14 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    groups:
+      drupal-core:
+        patterns:
+          - "drupal/core*"
+    ignore:
+      # A Drupal major is a planned upgrade of every core package together.
+      - dependency-name: "drupal/core*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "docker"
     directory: "/docker"
