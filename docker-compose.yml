@@ -105,7 +105,7 @@ services:
       - "traefik.enable=false"
     volumes:
       - ./data/redis:/data
-    command: ["redis-server"]
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "volatile-lfu"]
     networks:
       - internal
     healthcheck:
