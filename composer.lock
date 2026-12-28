@@ -1661,26 +1661,29 @@
         },
         {
             "name": "drupal/gin_toolbar",
-            "version": "3.0.3",
+            "version": "3.0.4",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/gin_toolbar.git",
-                "reference": "3.0.3"
+                "reference": "3.0.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-3.0.3.zip",
-                "reference": "3.0.3",
-                "shasum": "ee766c18f50de9ab6f616a7543bccde67abfd2cd"
+                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-3.0.4.zip",
+                "reference": "3.0.4",
+                "shasum": "bd7efaac684ce29be3bb4af8e40c93281f466f6d"
             },
             "require": {
                 "drupal/core": "^11.2"
             },
+            "require-dev": {
+                "drupal/gin": "^5.0.17"
+            },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.3",
-                    "datestamp": "1768553642",
+                    "version": "3.0.4",
+                    "datestamp": "1797956400",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -1689,7 +1692,7 @@
             },
             "notification-url": "https://packages.drupal.org/8/downloads",
             "license": [
-                "GPL-2.0+"
+                "GPL-2.0-or-later"
             ],
             "authors": [
                 {
@@ -2679,22 +2682,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.8.1",
+            "version": "8.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
+                "reference": "69dc6662a952afe802faaf64798b6c3da5697fda"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
-                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/69dc6662a952afe802faaf64798b6c3da5697fda",
+                "reference": "69dc6662a952afe802faaf64798b6c3da5697fda",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^3.2",
-                "guzzlehttp/psr7": "^3.6.2",
+                "guzzlehttp/promises": "^3.3",
+                "guzzlehttp/psr7": "^3.8",
                 "php": "^7.4 || ^8.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
@@ -2786,7 +2789,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.8.1"
+                "source": "https://github.com/guzzle/guzzle/tree/8.9.1"
             },
             "funding": [
                 {
@@ -2802,20 +2805,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-17T00:46:46+00:00"
+            "time": "2026-12-26T19:51:20+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "3.2.0",
+            "version": "3.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "a201cc78db93065f891278f86eaeaa1c97c5a158"
+                "reference": "04fb16461c6bc5222e5285fd226bf723d8df09fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/a201cc78db93065f891278f86eaeaa1c97c5a158",
-                "reference": "a201cc78db93065f891278f86eaeaa1c97c5a158",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/04fb16461c6bc5222e5285fd226bf723d8df09fe",
+                "reference": "04fb16461c6bc5222e5285fd226bf723d8df09fe",
                 "shasum": ""
             },
             "require": {
@@ -2870,7 +2873,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/3.2.0"
+                "source": "https://github.com/guzzle/promises/tree/3.3.0"
             },
             "funding": [
                 {
@@ -2886,20 +2889,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T03:48:02+00:00"
+            "time": "2026-12-26T16:16:33+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.7.0",
+            "version": "3.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+                "reference": "82a3b59c8ce7768139eb23cc8cf12749466f7252"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
-                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/82a3b59c8ce7768139eb23cc8cf12749466f7252",
+                "reference": "82a3b59c8ce7768139eb23cc8cf12749466f7252",
                 "shasum": ""
             },
             "require": {
@@ -2991,7 +2994,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
+                "source": "https://github.com/guzzle/psr7/tree/3.8.0"
             },
             "funding": [
                 {
@@ -3007,7 +3010,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-17T02:59:12+00:00"
+            "time": "2026-12-25T19:44:44+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
@@ -3585,16 +3588,16 @@
         },
         {
             "name": "pear/pear-core-minimal",
-            "version": "v1.10.18",
+            "version": "v1.10.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pear/pear-core-minimal.git",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1"
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
-                "reference": "c7b55789d01de0ce090d289b73f1bbd6a2f113b1",
+                "url": "https://api.github.com/repos/pear/pear-core-minimal/zipball/76a4e650ca610b042ecfee523ef51390db89c0ca",
+                "reference": "76a4e650ca610b042ecfee523ef51390db89c0ca",
                 "shasum": ""
             },
             "require": {
@@ -3623,6 +3626,11 @@
                     "name": "Christian Weiske",
                     "email": "cweiske@php.net",
                     "role": "Lead"
+                },
+                {
+                    "name": "Chuck Burgess",
+                    "email": "ashnazg@php.net",
+                    "role": "Lead"
                 }
             ],
             "description": "Minimal set of PEAR core files to be used as composer dependency",
@@ -3630,7 +3638,7 @@
                 "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=PEAR",
                 "source": "https://github.com/pear/pear-core-minimal"
             },
-            "time": "2025-12-14T20:37:07+00:00"
+            "time": "2026-12-21T16:40:37+00:00"
         },
         {
             "name": "pear/pear_exception",
@@ -4431,24 +4439,24 @@
         },
         {
             "name": "sebastian/diff",
-            "version": "7.0.1",
+            "version": "7.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6"
+                "reference": "2897a16cdd5695154e21d0d7dc7d39d2b153e094"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6",
-                "reference": "cd4cabe39f8a4e8ee6818ba99f10a05561ea4ad6",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/2897a16cdd5695154e21d0d7dc7d39d2b153e094",
+                "reference": "2897a16cdd5695154e21d0d7dc7d39d2b153e094",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.33",
-                "symfony/process": "^7.4.17"
+                "phpunit/phpunit": "^12.5.50",
+                "symfony/process": "^7.4.27"
             },
             "type": "library",
             "extra": {
@@ -4486,7 +4494,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/diff/issues",
                 "security": "https://github.com/sebastianbergmann/diff/security/policy",
-                "source": "https://github.com/sebastianbergmann/diff/tree/7.0.1"
+                "source": "https://github.com/sebastianbergmann/diff/tree/7.0.2"
             },
             "funding": [
                 {
@@ -4500,13 +4508,9 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/diff",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-25T15:35:54+00:00"
+            "time": "2026-12-20T10:14:51+00:00"
         },
         {
             "name": "symfony/console",
@@ -7630,16 +7634,16 @@
         },
         {
             "name": "twig/html-extra",
-            "version": "v3.31.1",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/html-extra.git",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900"
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/e25770102c1447ba769fedb76552864a7c82d900",
-                "reference": "e25770102c1447ba769fedb76552864a7c82d900",
+                "url": "https://api.github.com/repos/twigphp/html-extra/zipball/1831727b582e0e12f4bf57dd81a80735c8d887df",
+                "reference": "1831727b582e0e12f4bf57dd81a80735c8d887df",
                 "shasum": ""
             },
             "require": {
@@ -7682,7 +7686,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/html-extra/tree/v3.31.1"
+                "source": "https://github.com/twigphp/html-extra/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -7694,7 +7698,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T11:48:58+00:00"
+            "time": "2026-12-06T22:05:29+00:00"
         },
         {
             "name": "twig/twig",
@@ -8491,12 +8495,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.3.0"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.11.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
