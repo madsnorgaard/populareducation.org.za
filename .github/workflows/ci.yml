@@ -18,8 +18,9 @@ jobs:
           extensions: gd, pdo_mysql, mbstring
           tools: composer:v2
 
+      # no-check-all: the html5 alias in composer.json is an exact version. Drop both together.
       - name: Validate composer.json
-        run: composer validate --strict --no-check-publish
+        run: composer validate --strict --no-check-publish --no-check-all
 
       - name: Install dependencies
         run: composer install --no-interaction --no-progress --prefer-dist
